@@ -190,6 +190,16 @@ const Footer = (props: Props) => {
                   {translate("Radha Krishna")}
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://ramayana.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  {translate("Ramayana")}
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -225,7 +235,7 @@ const Footer = (props: Props) => {
               </li>
               <li>
                 <a
-                  href="mailto:contact@bhagavadgita.io"
+                  href="mailto:contact@vedvyas.com"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
                   {translate("Contact Us")}

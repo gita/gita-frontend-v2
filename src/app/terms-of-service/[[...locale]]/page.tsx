@@ -314,10 +314,10 @@ export default async function TermsOfService(props: ParamsWithLocale) {
           <p>
             {translate("By email")}:{" "}
             <a
-              href="mailto:contact@bhagavadgita.io"
+              href="mailto:contact@vedvyas.com"
               className="text-prakash-primary hover:underline dark:text-nisha-primary"
             >
-              contact@bhagavadgita.io
+              contact@vedvyas.com
             </a>
           </p>
         </>

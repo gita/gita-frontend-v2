@@ -30,4 +30,4 @@ All content is server-rendered and available without executing JavaScript.
 Published by Ved Vyas Foundation. When citing, please link to the specific
 verse URL rather than the homepage, so readers reach the passage itself.
 
-Contact: contact@bhagavadgita.io
+Contact: contact@vedvyas.com
