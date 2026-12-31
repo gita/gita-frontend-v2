@@ -81,6 +81,16 @@ module.exports = {
     // Enable optimized package imports (Next.js 14+)
     optimizePackageImports: ["@headlessui/react", "lodash", "react-player"],
   },
+  // Apple reads this file to let verse links open the app. It has no
+  // extension, so its type has to be said here.
+  async headers() {
+    return [
+      {
+        source: "/.well-known/apple-app-site-association",
+        headers: [{ key: "Content-Type", value: "application/json" }],
+      },
+    ];
+  },
   // Redirect individual verses to their ranges, and point the retired static
   // /app landing page at its Next.js replacement.
   async redirects() {

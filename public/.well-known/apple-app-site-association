@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CQ8S847C2K.com.gitainitiative.bhagavadgita"],
+        "components": [
+          { "/": "/chapter/*/verse/*", "comment": "A verse opens in the app when it is installed" }
+        ]
+      }
+    ]
+  }
+}
