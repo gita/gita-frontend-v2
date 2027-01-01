@@ -28,13 +28,17 @@ const SocialIcon = ({ name }: { name: string }) => {
   return <Github className="size-5" />;
 };
 
+/** The foundation is in India, but build servers run on UTC. */
+const currentYear = () =>
+  new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Kolkata" }).format(new Date());
+
 type Props = {
   translate: Translate;
 };
 
 const Footer = (props: Props) => {
   const { translate } = props;
-  const year = new Date().getFullYear();
+  const year = currentYear();
 
   return (
     <footer className="bg-background/80 border-t py-12 backdrop-blur-xs">
@@ -190,6 +194,16 @@ const Footer = (props: Props) => {
                   {translate("Radha Krishna")}
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://ramayana.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-muted-foreground hover:text-primary transition-colors"
+                >
+                  {translate("Ramayana")}
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -225,7 +239,7 @@ const Footer = (props: Props) => {
               </li>
               <li>
                 <a
-                  href="mailto:contact@bhagavadgita.io"
+                  href="mailto:contact@vedvyas.com"
                   className="text-muted-foreground hover:text-primary transition-colors"
                 >
                   {translate("Contact Us")}

@@ -69,8 +69,8 @@ in four files:
 - `src/app/copyright/[[...locale]]/page.tsx`
 - `src/components/Footers/Footer.tsx`
 
-The contact address stays `contact@bhagavadgita.io`. That mailbox is still live on the old
-domain, so leave every `mailto:` alone if this is ever revisited.
+Update 2027-01-01: the contact address is now `contact@vedvyas.com`. Mail to
+`contact@bhagavadgita.io` still reaches the same inbox.
 
 ---
 

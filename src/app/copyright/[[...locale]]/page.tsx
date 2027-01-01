@@ -218,10 +218,10 @@ export default async function Copyright(props: ParamsWithLocale) {
               "For API documentation and access, please visit our developer portal or contact us at",
             )}{" "}
             <a
-              href="mailto:contact@bhagavadgita.io"
+              href="mailto:contact@vedvyas.com"
               className="text-prakash-primary hover:underline dark:text-nisha-primary"
             >
-              contact@bhagavadgita.io
+              contact@vedvyas.com
             </a>
           </p>
         </>
@@ -293,10 +293,10 @@ export default async function Copyright(props: ParamsWithLocale) {
           <p className="mb-2">
             <strong>{translate("Email")}:</strong>{" "}
             <a
-              href="mailto:contact@bhagavadgita.io"
+              href="mailto:contact@vedvyas.com"
               className="text-prakash-primary hover:underline dark:text-nisha-primary"
             >
-              contact@bhagavadgita.io
+              contact@vedvyas.com
             </a>
           </p>
           <p className="text-sm text-muted-foreground">
